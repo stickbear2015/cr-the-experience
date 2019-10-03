@@ -25,6 +25,7 @@
 
 ;keys for toggles.
 #key {alt-shift-r} {RedAlertToggle}
+#key {alt-shift-u} {ToggleUpdate}
 #key {Control-shift-M} {showermusictoggle}
 #key f11 {ambtoggle}
 #Key {control-l} {lag}
@@ -107,4 +108,4 @@
 #key Alt-shift-T {ToggleSocialText}
 #key {Control-alt-R} {toggleReboot}
 #key {Control-alt-I} {toggleSoundpackIntroMessage}
-#key alt-v {spversion}
+#key alt-v {spversion; #var cvcheck 1}

@@ -13,3 +13,12 @@
 #trigger {A spasm takes over your limbs as * and discharges a large amount of electricity into you.} {#gagline all; playsound {Cosmic Rage/general/gmc/synaptic.wav} @vol}
 #trigger {* taps a button on * synaptic stimulator *} {#gagline all; playsound {Cosmic Rage/general/gmc/synaptic.wav} @vol}
 #trigger {* We have suffered casualties and are requesting a medical evacuation ship for immediate extraction of all injured persons to the Galactic Medical Complex.} {#gagline all; playsound {Cosmic Rage/general/gmc/alarm.wav} @vol}
+#trigger {The doors sllide open, allowing you to disembark.} {#gagline all; playsound {Cosmic Rage/general/gmc/ambdooropen.wav} @vol}
+#trigger {The doors slide shut behind you.} {#if {@siren = 1} {#pc @sirenHandle stop; #var siren 0}; #alarm 1 { playsound {Cosmic Rage/general/gmc/ambdoorclose.wav} @vol}}
+#trigger {The door on The Ambulance * slides open.} {playsound {Cosmic Rage/general/gmc/ambdooropen.wav} @vol}
+#trigger {You tap a button, activating the siren.} {#gagline all; loopsound {cosmic rage/general/gmc/sirenin.wav} @vevol; #var sirenHandle %playHandle; #var siren 1}
+#trigger {The siren continues to wail.} {#gagline all;  #if {@siren = 0}  {loopsound {cosmic rage/general/gmc/sirenin.wav} @vevol; #var sirenHandle %playHandle; #var siren 1}}
+#trigger {A ululating siren wails from The Ambulance * and is accompanied by flashing blue lights.} {playsound {Cosmic Rage/general/gmc/sirenout.wav} @vol}
+#trigger {The door slides shut.} {#alarm 1 { playsound {Cosmic Rage/general/gmc/ambdoorclose.wav} @vol}}
+#trigger {You slide * into a storage compartment.} {playsound {Cosmic Rage/general/gmc/gurneyload.wav} @vol}
+#trigger {You pull * from a nearby storage compartment.} {playsound {Cosmic Rage/general/gmc/gurneyunload.wav} @vol}
